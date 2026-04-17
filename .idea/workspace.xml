@@ -15,6 +15,7 @@
     </option>
   </component>
   <component name="Git.Settings">
+    <option name="PUSH_AUTO_UPDATE" value="true" />
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
         <entry key="$PROJECT_DIR$" value="main" />
@@ -74,7 +75,7 @@
       <option name="presentableId" value="Default" />
       <updated>1776448039403</updated>
       <workItem from="1776448044659" duration="1601000" />
-      <workItem from="1776449661875" duration="659000" />
+      <workItem from="1776449661875" duration="817000" />
     </task>
     <task id="LOCAL-00001" summary="added analysis file">
       <option name="closed" value="true" />
@@ -116,7 +117,15 @@
       <option name="project" value="LOCAL" />
       <updated>1776450175262</updated>
     </task>
-    <option name="localTasksCounter" value="6" />
+    <task id="LOCAL-00006" summary="temporary title change">
+      <option name="closed" value="true" />
+      <created>1776450342689</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1776450342689</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -155,6 +164,7 @@
     <MESSAGE value="update Lviv sales to 950le" />
     <MESSAGE value="update Lviv sales to 950" />
     <MESSAGE value="temporary title change" />
-    <option name="LAST_COMMIT_MESSAGE" value="temporary title change" />
+    <MESSAGE value="Merge remote-tracking branch 'origin/main'" />
+    <option name="LAST_COMMIT_MESSAGE" value="Merge remote-tracking branch 'origin/main'" />
   </component>
 </project>
